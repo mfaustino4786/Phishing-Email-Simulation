@@ -26,7 +26,7 @@ This project demonstrates a controlled phishing campaign using **GoPhish** to te
 - Collected metrics on simulated phishing engagement.
 - Produced user-friendly training materials to improve security awareness.
 
-- 📖 [View Full Walkthrough](WALKTHROUGH.md)
+- 📖 [View Full Walkthrough](https://github.com/mfaustino4786/Phishing-Email-Simulation/blob/main/Walkthrough.md)
 
 ## Disclaimer
 This project was conducted in a closed, controlled environment for educational purposes only. It is not intended for real-world phishing or malicious activity.
