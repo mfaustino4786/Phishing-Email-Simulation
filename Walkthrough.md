@@ -10,8 +10,6 @@ Commands
 wget https://github.com/gophish/gophish/releases/latest/download/gophish-v<VER>-linux-64bit.zip
 unzip gophish-*.zip -d gophish
 cd gophish
-# config.json → admin_server.listen_url "0.0.0.0:3333", "use_tls": false
-sudo ./gophish
 
 ![install](https://github.com/mfaustino4786/Phishing-Email-Simulation/blob/main/screenshots/screenshots/.1%20install%20gophish.png)
 
